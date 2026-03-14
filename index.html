@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puran Bharat Road Carriers</title>
+  <style>
+    :root{
+      --bg:#06111f;
+      --panel:#122033;
+      --text:#e8eef7;
+      --muted:#b7c4d6;
+      --line:rgba(255,255,255,.10);
+      --accent:#26c6da;
+      --accent-dark:#0b2230;
+      --green:#20c05c;
+      --light:#f7fafc;
+      --ink:#182433;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial, Helvetica, sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1180px;margin:0 auto;padding:0 20px}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(6,17,31,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+    .brand{font-size:28px;font-weight:800}
+    .nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap;color:#d2dbea;font-size:14px}
+    .btn{display:inline-block;padding:13px 22px;border-radius:14px;font-weight:700;transition:.2s ease}
+    .btn:hover{transform:translateY(-1px)}
+    .btn-primary{background:var(--accent);color:var(--accent-dark)}
+    .btn-green{background:var(--green);color:#fff}
+    .hero{background:radial-gradient(circle at top right, rgba(38,198,218,.16), transparent 24%),radial-gradient(circle at bottom left, rgba(38,198,218,.10), transparent 28%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:72px 0}
+    h1{margin:0 0 12px;font-size:52px;line-height:1.06;max-width:760px}
+    .sub{color:var(--muted);font-size:18px;max-width:720px}
+    .meta{margin-top:16px;color:#c9d4e4;font-size:16px}
+    .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .stat{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:24px;padding:24px}
+    .stat strong{display:block;font-size:34px;color:#8ce7f1}
+    .stat span{display:block;margin-top:8px;color:#d2dbea;font-size:14px}
+    section{padding:72px 0}
+    h2{font-size:38px;margin:0 0 18px}
+    .light{background:var(--light);color:var(--ink)}
+    .cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .cards-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e7edf4;border-radius:22px;padding:22px;box-shadow:0 8px 24px rgba(16,24,40,.06)}
+    .dark-card{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:22px;padding:22px}
+    .card h3,.dark-card h3{margin:0 0 10px}
+    .muted{color:#5a6b7d}
+    .dark-muted{color:#c9d4e4}
+    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+    .contact-box{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:24px;padding:24px}
+    .contact-box p{margin:8px 0;color:#d5dfed}
+    footer{padding:24px 0;text-align:center;color:#95a6ba;border-top:1px solid var(--line)}
+    @media (max-width: 980px){.hero-grid,.contact-wrap,.cards-4,.cards-2{grid-template-columns:1fr}h1{font-size:40px}h2{font-size:30px}}
+    @media (max-width: 700px){.nav-links{display:none}.stats{grid-template-columns:1fr}.brand{font-size:22px}h1{font-size:32px}.hero-grid{padding:52px 0}section{padding:54px 0}}
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <div class="container nav-inner">
+      <div class="brand">Puran Bharat Road Carriers</div>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#routes">Routes</a>
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>Reliable Transport Across NCR &amp; Pan India</h1>
+        <div class="sub">Open and closed container transport, trailers, and heavy cargo movement for major business corridors.</div>
+        <div class="meta">Established in 1980 • Bhiwadi, Rajasthan</div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#services">Explore Services</a>
+          <a class="btn btn-green" href="https://wa.me/919560622819" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><strong>60+</strong><span>Fleet Strength</span></div>
+        <div class="stat"><strong>24/7</strong><span>Operational Support</span></div>
+        <div class="stat"><strong>NCR</strong><span>Core Network</span></div>
+        <div class="stat"><strong>Pan India</strong><span>Delivery Reach</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="light">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="cards-4">
+        <div class="card"><h3>Open Container Transport</h3><div class="muted">Flexible open-body movement for industrial and commercial cargo.</div></div>
+        <div class="card"><h3>Closed Container Transport</h3><div class="muted">Protected cargo movement for secure and weather-sensitive loads.</div></div>
+        <div class="card"><h3>Trailers &amp; Heavy Cargo</h3><div class="muted">Transport support for oversized, heavy, and project-based cargo requirements.</div></div>
+        <div class="card"><h3>Long Route Operations</h3><div class="muted">Reliable intercity movement across major commercial corridors.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fleet">
+    <div class="container">
+      <h2>Fleet</h2>
+      <div class="cards-4">
+        <div class="dark-card"><h3>10 ft</h3><div class="dark-muted">Open &amp; Closed Containers</div></div>
+        <div class="dark-card"><h3>14 ft</h3><div class="dark-muted">Open &amp; Closed Containers</div></div>
+        <div class="dark-card"><h3>20 ft</h3><div class="dark-muted">Open &amp; Closed Containers</div></div>
+        <div class="dark-card"><h3>24 ft</h3><div class="dark-muted">Open &amp; Closed Containers</div></div>
+        <div class="dark-card"><h3>32 ft</h3><div class="dark-muted">Open &amp; Closed Containers</div></div>
+        <div class="dark-card"><h3>Trailers</h3><div class="dark-muted">Heavy-duty route support</div></div>
+        <div class="dark-card"><h3>Heavy Cargo Trucks</h3><div class="dark-muted">For project and oversized loads</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" class="light">
+    <div class="container">
+      <h2>Routes</h2>
+      <div class="cards-2">
+        <div class="card">NCR Corridor</div>
+        <div class="card">Delhi - Mumbai</div>
+        <div class="card">Delhi - Gujarat</div>
+        <div class="card">Delhi - Kolkata</div>
+        <div class="card">Delhi - Jaipur</div>
+        <div class="card">Delhi - Bangalore</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact-wrap">
+      <div>
+        <h2>Contact</h2>
+        <div class="sub">For transport requirements, route movement, and cargo enquiries, connect directly with our team.</div>
+      </div>
+      <div class="contact-box">
+        <p><strong>Company:</strong> Puran Bharat Road Carriers</p>
+        <p><strong>Location:</strong> Bhiwadi, Rajasthan</p>
+        <p><strong>Phone:</strong> +91 95606 22819</p>
+        <p><strong>Email:</strong> madhavyadav@pbrc.co.in</p>
+        <p style="margin-top:18px;"><a class="btn btn-green" href="https://wa.me/919560622819" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>© 2026 Puran Bharat Road Carriers</footer>
+</body>
+</html>
